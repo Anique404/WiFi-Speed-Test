@@ -14,7 +14,7 @@ browser-cookie3==0.19.1
 
 cachetools==5.5.0
 
-certifi==2024.8.30
+certifi==2026.10.18
 
 cffi==1.17.1
 
